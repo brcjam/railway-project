@@ -1,0 +1,12 @@
+{
+  "name": "second-railway-project",
+  "version": "1.0.0",
+  "description": "Second project for Railway workspace testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
